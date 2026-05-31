@@ -1,15 +1,17 @@
 using Unity.Entities;
 using Unity.Mathematics;
+using Unity.NetCode;
 
 public struct Team : IComponentData
 {
     public int Value;
 }
 
+
 public struct Health : IComponentData
 {
-    public float Value;
-    public float MaxValue;
+    [GhostField] public float Value;
+    [GhostField] public float MaxValue;
 }
 
 public struct HitBox : IComponentData

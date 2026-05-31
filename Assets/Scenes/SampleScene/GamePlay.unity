@@ -347,8 +347,8 @@ MonoBehaviour:
     StartTime: 0
     EndTime: 600
     SpawnInterval: 5
-    SpawnCount: 4
-    MaxAlive: 30
+    SpawnCount: 1000
+    MaxAlive: 10000
     HealthMultiplier: 1
   - SessionId: 2
     EnemyPrefab: {fileID: 1447615719655395701, guid: a50460ced5af7114c9746b7922e03c8a, type: 3}

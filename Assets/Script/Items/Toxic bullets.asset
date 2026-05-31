@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fa9f4b75c1572ce44910cc4ad95195e1, type: 3}
   m_Name: Toxic bullets
   m_EditorClassIdentifier: Assembly-CSharp::ShopItemDefinitionAsset
-  ItemId: 0
-  DisplayName: Toxic
-  Description: assd
+  ItemId: 103
+  DisplayName: Toxic bullets
+  Description: Bullets poison creates puddle on hit
   Icon: {fileID: 10915, guid: 0000000000000000f000000000000000, type: 0}
   Price: 10
   Effects:
